@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "sipcp-backend"
+version = "0.1.0"
+description = "Sistema Inteligente de Planejamento de Compras Públicas - Backend"
+authors = ["SICP Team"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.110.0"
+uvicorn = "^0.27.0"
+motor = "^3.3.0"
+beanie = "^1.25.0"
+pydantic = {extras = ["email"], version = "^2.12.4"}
+pydantic-settings = "^2.2.0"
+python-multipart = "^0.0.9"
+pymupdf = "^1.23.0"
+bcrypt = "^4.0.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+httpx = "^0.27.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+black = "^24.0.0"
+isort = "^5.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
